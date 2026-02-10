@@ -1,0 +1,15 @@
+<svg width="320" height="200" viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#6B82FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="24" fill="#0E1228"/>
+  <rect x="18" y="18" width="284" height="164" rx="20" fill="url(#g2)" fill-opacity="0.28"/>
+  <rect x="40" y="60" width="90" height="16" rx="8" fill="#9FF3E5" fill-opacity="0.7"/>
+  <rect x="40" y="90" width="140" height="16" rx="8" fill="#BBD0FF" fill-opacity="0.6"/>
+  <rect x="40" y="120" width="110" height="16" rx="8" fill="#C2B3FF" fill-opacity="0.6"/>
+  <circle cx="240" cy="90" r="34" stroke="#DFF7F3" stroke-width="3"/>
+  <text x="24" y="180" fill="#C7D4FF" font-size="14" font-family="Inter, Arial">Dashboard</text>
+</svg>
